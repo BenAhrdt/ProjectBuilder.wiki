@@ -2,7 +2,7 @@
 
 ## Artikelliste
 
-Die Artikelliste zeigt Artikelnummer, Beschreibung, Herstellerdaten, Preis und Rabattgruppe. Über die Suche lassen sich Artikel schnell finden. Auf breiten Ansichten wird eine Tabelle verwendet; auf kleineren Fenstern wechselt die Darstellung in lesbare Karten.
+Die Artikelliste zeigt Artikelnummer, Beschreibung, Herstellerdaten, Preis und Rabattgruppe. Über die Suche lassen sich Artikel schnell finden. Auf breiten Ansichten wird eine Tabelle verwendet; auf kleineren Fenstern wechselt die Darstellung in lesbare Karten. Große Listen werden seitenweise geladen, damit Navigation und Bearbeitung flüssig bleiben.
 
 ## Preisliste importieren
 

@@ -21,6 +21,7 @@ ProjectBuilder unterstützt den kompletten Ablauf von der Kunden- und Artikeldat
 | Exporte | Projektdatei, Übersicht, Excel, Word, PDF und GAEB |
 | Salesforce | Verbindung, Kundenimport, Artikelimport, Opportunity-/Angebotssynchronisation |
 | Datensicherheit | Manuelle und automatische Backups, Wiederherstellung, lokale Datenhaltung |
+| Datenbankprofile | Getrennte Datenbestände, Profilkopien, Wechsel und Löschen inaktiver Profile |
 | Anwendung | Globale Suche, Deutsch/Englisch/Spanisch, Changelog, Wiki-Link und Update-Status |
 
 ## Anleitungen

@@ -10,6 +10,10 @@ Die Kundenübersicht bietet:
 - Neuanlage und Bearbeitung von Kunden,
 - Salesforce-Suche und Aktualisierung verknüpfter Kunden.
 
+Die rote Aktion **Kundenliste leeren** entfernt alle Kunden des aktiven
+Datenbankprofils nach einer Sicherheitsabfrage. Bestehende Projekte bleiben
+erhalten, werden aber ohne Kundenzuordnung gespeichert.
+
 ## Kundendetails
 
 In den Kundendetails werden Stammdaten, Rabattgruppen und zusätzliche Informationen gepflegt. Änderungen werden automatisch gespeichert. Rabattänderungen bleiben nachvollziehbar und werden mit Quelle und Zeitpunkt protokolliert.
