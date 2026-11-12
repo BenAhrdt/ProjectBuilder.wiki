@@ -40,6 +40,8 @@ Für Positionen stehen unter anderem zur Verfügung:
 - zugeordneter Inbetriebnahmetyp 1 bis 5 direkt am Artikel,
 - Übersicht der benötigten Inbetriebnahmen getrennt nach Typ 1 bis 5 in der
   Projektkopfzeile,
+- CON- und Kommunikationsmodule benötigen keine Inbetriebnahme und werden aus
+  der Typ-2-Zählung ausgeschlossen,
 - Preisansicht als Listenpreis oder rabattierter Preis.
 
 Ein Festpreis hat Vorrang vor Kunden- und Sonderrabatt. Die Eigenschaften-Modal zeigt den resultierenden Preis direkt als Vorschau.
