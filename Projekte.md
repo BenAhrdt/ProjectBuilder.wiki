@@ -46,6 +46,29 @@ Für Positionen stehen unter anderem zur Verfügung:
 
 Ein Festpreis hat Vorrang vor Kunden- und Sonderrabatt. Die Eigenschaften-Modal zeigt den resultierenden Preis direkt als Vorschau.
 
+## Labels und Vererbung
+
+Strukturknoten und einzelne Artikelpositionen koennen mehrere farbige Labels
+mit linker oder rechter Ausrichtung erhalten. Wiederkehrende Kombinationen
+lassen sich als Labelvorlagen speichern, ersetzen oder loeschen und direkt aus
+dem Drei-Punkt-Menue anwenden.
+
+Bei Strukturknoten steuert **An untergeordnete Ebenen vererben**, ob die
+Labels an untergeordnete Knoten und direkt darunterliegende Artikel
+weitergegeben werden. Ein untergeordneter Knoten kann **Labels der
+uebergeordneten Ebene erben** deaktivieren. Einzelne geerbte Labels koennen
+zusaetzlich ueber **Fuer diese Ebene ausblenden** ausgeblendet werden.
+
+Artikel koennen Labels von ihrer uebergeordneten Struktur erben und einzelne
+geerbte Labels ausblenden. Als Endknoten vererben Artikel Labels nicht weiter.
+Eigene Labels bleiben unabhaengig von geerbten Labels erhalten. Geerbte Labels
+werden im Projektbaum optisch abgeschwaecht dargestellt.
+
+Labels und Vererbungsregeln werden mit dem Projekt gespeichert und bei
+Projektduplikaten sowie Projektdatei-Export und -Import uebernommen. Der
+Uebersichtsplan und serverseitig erzeugte Salesforce-Dokumente verwenden
+dieselben Regeln.
+
 ## Export
 
 Aus dem Projekt können unter anderem Projektdatei, Übersicht, Excel, Word, PDF und GAEB erzeugt werden. Die Übersicht stellt die Messstellen und Feldverbindungen als lesbaren Plan dar und kann vor Feld-Detailseiten zusätzliche Verteilungsübersichten zeigen.
