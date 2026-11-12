@@ -17,7 +17,7 @@ ProjectBuilder unterstützt den kompletten Ablauf von der Kunden- und Artikeldat
 | --- | --- |
 | Kunden | Suche, Sortierung, Salesforce-Import, Kundendaten, Rabattgruppen, Geschäftsentwicklung |
 | Artikel | Preislistenimport, Salesforce-Preisbuch, Suche, Preise, Rabattgruppen, GridVis-Items, Vertriebskategorien |
-| Projekte | Anlegen, Duplizieren, Strukturbaum, Favoriten, Drag & Drop, Artikeltausch, Rabatte, Festpreise |
+| Projekte | Anlegen, Duplizieren, Strukturbaum, Favoriten, Drag & Drop, Artikeltausch, Rabatte, Festpreise, GridVis-Items und Inbetriebnahmetypen |
 | Exporte | Projektdatei, Übersicht, Excel, Word, PDF und GAEB |
 | Salesforce | Verbindung, Kundenimport, Artikelimport, Opportunity-/Angebotssynchronisation |
 | Datensicherheit | Manuelle und automatische Backups, Wiederherstellung, lokale Datenhaltung |

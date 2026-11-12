@@ -37,6 +37,9 @@ Für Positionen stehen unter anderem zur Verfügung:
 - Sonderrabatt pro Position,
 - Festpreis pro Stück,
 - automatische GridVis-Item-Anzahl,
+- zugeordneter Inbetriebnahmetyp 1 bis 5 direkt am Artikel,
+- Übersicht der benötigten Inbetriebnahmen getrennt nach Typ 1 bis 5 in der
+  Projektkopfzeile,
 - Preisansicht als Listenpreis oder rabattierter Preis.
 
 Ein Festpreis hat Vorrang vor Kunden- und Sonderrabatt. Die Eigenschaften-Modal zeigt den resultierenden Preis direkt als Vorschau.
