@@ -48,6 +48,8 @@ Ein Festpreis hat Vorrang vor Kunden- und Sonderrabatt. Die Eigenschaften-Modal 
 
 ## Labels und Vererbung
 
+Eine kompakte Anleitung steht auf der Seite [Labels und Vererbung](Labels-und-Vererbung).
+
 Strukturknoten und einzelne Artikelpositionen koennen mehrere farbige Labels
 mit linker oder rechter Ausrichtung erhalten. Wiederkehrende Kombinationen
 lassen sich als Labelvorlagen speichern, ersetzen oder loeschen und direkt aus

@@ -30,6 +30,7 @@ ProjectBuilder unterstützt den kompletten Ablauf von der Kunden- und Artikeldat
 - [Kunden verwalten](Kunden)
 - [Artikel und Preise](Artikel-und-Preise)
 - [Projekte bearbeiten](Projekte)
+- [Labels und Vererbung](Labels-und-Vererbung)
 - [Salesforce-Anbindung](Salesforce)
 - [Backup und Einstellungen](Backup-und-Einstellungen)
 - [Screenshot-Plan](Screenshot-Plan)
