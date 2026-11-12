@@ -14,6 +14,19 @@ Die Projektansicht ist als Arbeitsfläche aufgebaut:
 
 Gebäude, allgemeine Positionen, Verteilungen, Felder und Messstellen können angelegt, verschoben und über die Struktur bearbeitet werden. Artikelpositionen lassen sich per Drag & Drop sortieren. Positionsebenen, Artikel und Messstellen können direkt auf zulässigen Ebenen liegen; beim Ablegen entscheidet der Bereich einer Zeile zwischen Kind-Einfügen und Sortierung auf derselben Ebene.
 
+Beim Ziehen eines Strukturknotens zeigt die Oberfläche die geplante Aktion
+direkt an: Eine grüne Umrandung bedeutet, dass der Knoten als Unterebene in
+die markierte Ebene eingefügt wird. Ein blauer Strich vor oder nach einer Zeile
+markiert die Position, an der der Knoten auf derselben Ebene einsortiert wird.
+
+## Daten und Bilder
+
+Im Tab **Daten / Bilder** können projektbezogene Dateien bis 100 MB pro Datei
+hochgeladen, per Vorschau geöffnet, heruntergeladen, umbenannt und gelöscht
+werden. Die Vorschau von Bildern, PDFs und weiteren unterstützten Dateitypen
+wird über **Öffnen** ausschließlich in einem neuen Browser-Tab geöffnet; der
+aktuelle ProjectBuilder-Tab bleibt dabei unverändert.
+
 ## Preise und Positionen
 
 Für Positionen stehen unter anderem zur Verfügung:
