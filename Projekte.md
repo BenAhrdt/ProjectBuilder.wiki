@@ -40,8 +40,11 @@ Für Positionen stehen unter anderem zur Verfügung:
 - zugeordneter Inbetriebnahmetyp 1 bis 5 direkt am Artikel,
 - Übersicht der benötigten Inbetriebnahmen getrennt nach Typ 1 bis 5 in der
   Projektkopfzeile,
+- EMD-Zähler als Typ 5,
 - CON- und Kommunikationsmodule benötigen keine Inbetriebnahme und werden aus
   der Typ-2-Zählung ausgeschlossen,
+- DL510-Inbetriebnahme-Dienstleistungsartikel erhalten kein eigenes Badge und
+  werden nicht zusätzlich gezählt,
 - Preisansicht als Listenpreis oder rabattierter Preis.
 
 Ein Festpreis hat Vorrang vor Kunden- und Sonderrabatt. Die Eigenschaften-Modal zeigt den resultierenden Preis direkt als Vorschau.
@@ -74,6 +77,12 @@ dieselben Regeln.
 ## Export
 
 Aus dem Projekt können unter anderem Projektdatei, Übersicht, Excel, Word, PDF und GAEB erzeugt werden. Die Übersicht stellt die Messstellen und Feldverbindungen als lesbaren Plan dar und kann vor Feld-Detailseiten zusätzliche Verteilungsübersichten zeigen.
+
+Der Excel-Export erzeugt zusätzlich das Blatt [Inbetriebnahme und Excel-Export](Inbetriebnahme-und-Excel-Export).
+Es verwendet das ProjectBuilder-Design mit Janitza-Kopf und übernimmt nur
+vorhandene Projektinformationen. UMG 800 erhält keine Wandlerschlüsse;
+`x/333mV` wird als **Low Power** erkannt. Fehlende Dokumentationswerte bleiben
+leer.
 
 ### Projektdatei importieren
 

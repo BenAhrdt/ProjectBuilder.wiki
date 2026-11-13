@@ -16,6 +16,11 @@ Wenn Salesforce verbunden ist, kann das aktive Preisliste/Preisbuch eingelesen w
 
 Für Projektpositionen werden GridVis-Items automatisch aus Artikelmerkmalen abgeleitet. Der Wert kann am Artikel manuell korrigiert werden. Zusätzlich kann die Vertriebskategorie eines Artikels gepflegt werden, zum Beispiel **Gerät**, **Stromwandler/Sensor**, **Zubehör/Komponente** oder **Sonstiges**.
 
+Die aus den Artikeln ermittelte Itemzahl kann im Bereich [GridVis-Items](GridVis-Items)
+als Ausgangswert für die AZR-Rechner eines ausgewählten Projekts übernommen
+werden. Optionale und alternative Projektpositionen werden dabei nicht gezählt;
+Artikel ohne bekannten Item-Wert werden zur Prüfung gemeldet.
+
 <!-- SCREENSHOT-PLATZ 07: Artikelliste mit Suche, Preis, Rabattgruppe und Vertriebskategorie. -->
 <!-- SCREENSHOT-PLATZ 08: Preislistenimport mit Datei, Optionen und Importstatus. -->
 

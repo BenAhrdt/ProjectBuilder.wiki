@@ -12,6 +12,10 @@ Automatische Backups können aktiviert, zeitlich geplant und mit einem Zielordne
 
 Eine ProjectBuilder-Backupdatei wird ausgewählt. Die enthaltenen Datenbereiche werden erkannt; vor der Wiederherstellung können die zu ersetzenden Bereiche geprüft werden.
 
+Zu den auswählbaren Datenbereichen gehören auch **FAQ & Technik**. FAQ-Einträge
+und technische Gerätedaten werden gemeinsam mit dem aktiven Datenbankprofil
+gesichert und können daraus wiederhergestellt werden.
+
 ## Darstellung und Sprache
 
 In den Einstellungen lassen sich der bevorzugte lokale Port, der Browsermodus und die Sprache konfigurieren. Änderungen am Startverhalten werden beim nächsten Start wirksam.
@@ -23,6 +27,15 @@ angelegt und gewechselt werden. Das aktive Profil kann als neue Datenbank
 gespeichert werden; dabei werden Datenbank, Projektdateien und der
 profilbezogene Datenbestand kopiert. Inaktive benutzerdefinierte Profile können
 gelöscht werden. Das Standardprofil und das aktive Profil sind geschützt.
+
+### Anwendungsstart
+
+Unter **Einstellungen → Anwendungsstart** kann der bevorzugte lokale Port und
+das Verhalten nach der Updateprüfung eingestellt werden. Der Schalter
+**Salesforce beim Programmstart prüfen** ist standardmäßig aktiv. Die Prüfung
+läuft im Hintergrund; ohne Internet oder Salesforce-Verbindung startet die
+lokale Anwendung trotzdem. Eine Abmeldung entfernt die lokale ProjectBuilder-
+Sitzung und erfordert beim nächsten Zugriff eine erneute Anmeldung.
 
 ## Datenlisten leeren
 

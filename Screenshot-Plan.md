@@ -18,6 +18,9 @@ Die folgende Liste nennt genau, welche Bilder noch erstellt und an welcher Stell
 | 12 | Salesforce | Status und Synchronisation | `images/12-salesforce.png` |
 | 13 | Backup und Einstellungen | Backup-Konfiguration | `images/13-backup.png` |
 | 14 | Backup und Einstellungen | Wiederherstellung | `images/14-wiederherstellung.png` |
+| 15 | GridVis-Items | Projektauswahl und die drei AZR-Rechner | `images/15-gridvis-items.png` |
+| 16 | FAQ und technische Daten | Suche, Filter und geöffneter Eintrag | `images/16-faq-technik.png` |
+| 17 | Inbetriebnahme und Excel-Export | Inbetriebnahme-Blatt mit Kopf und Tabelle | `images/17-inbetriebnahme-export.png` |
 
 ## Aufnahmeregeln
 
