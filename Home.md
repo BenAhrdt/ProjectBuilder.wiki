@@ -27,6 +27,9 @@ ProjectBuilder unterstützt den kompletten Ablauf von der Kunden- und Artikeldat
 | Datenbankprofile | Getrennte Datenbestände, Profilkopien, Wechsel und Löschen inaktiver Profile |
 | Anwendung | Globale Suche, Deutsch/Englisch/Spanisch, Changelog, Wiki-Link und Update-Status |
 
+Für **FAQ & Technik** wird die gemeinsame Excel-Datei über den normalen lokalen
+Dateiauswahldialog manuell importiert.
+
 ## Anleitungen
 
 - [Erste Schritte](Erste-Schritte)

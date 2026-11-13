@@ -28,6 +28,10 @@ gespeichert werden; dabei werden Datenbank, Projektdateien und der
 profilbezogene Datenbestand kopiert. Inaktive benutzerdefinierte Profile können
 gelöscht werden. Das Standardprofil und das aktive Profil sind geschützt.
 
+Die globalen Einstellungen sind in getrennte Bereiche gegliedert: **Backup &
+Wiederherstellung**, **Datenbankprofile** und **Anwendungsstart**. Einen
+separaten Bereich für Dateiorte gibt es nicht.
+
 ### Anwendungsstart
 
 Unter **Einstellungen → Anwendungsstart** kann der bevorzugte lokale Port und

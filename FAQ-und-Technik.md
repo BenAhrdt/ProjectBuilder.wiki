@@ -25,6 +25,11 @@ Ein vorhandenes Blatt wird bei einem erneuten Import vollständig durch die
 Inhalte dieses Blatts ersetzt. Wird nur eines der beiden Datenblätter geliefert,
 bleibt der andere Datenbereich unverändert.
 
+Die Datei wird dabei über den normalen lokalen Dateiauswahldialog ausgewählt.
+FAQ & Technik verwendet keinen SharePoint-/OneDrive-Dateipfad und lädt beim
+Öffnen des Bereichs keine externe Datei automatisch nach. Änderungen an der
+Arbeitsmappe werden nach dem Speichern über **Excel importieren** eingelesen.
+
 ## FAQ-Spalten
 
 Die Vorlage verwendet unter anderem diese Spalten:
