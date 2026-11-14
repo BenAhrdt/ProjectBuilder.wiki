@@ -74,6 +74,26 @@ Projektduplikaten sowie Projektdatei-Export und -Import uebernommen. Der
 Uebersichtsplan und serverseitig erzeugte Salesforce-Dokumente verwenden
 dieselben Regeln.
 
+## Uebersichtsplan und Ebenenfarben
+
+Der Uebersichtsplan zeigt die Projektstruktur als verbundenen Plan. Neben der
+Gesamtuebersicht koennen Detailseiten fuer Verteilungen, Felder und
+Messstellen erzeugt werden. Preise koennen ein- oder ausgeblendet und als
+Listenpreise oder rabattierte Preise angezeigt werden.
+
+Im Dialog **Ebenenfarben** werden die Ebenen in Top-down-Reihenfolge angezeigt:
+**Gesamt**, **Gebaeude**, **Verteilung**, **Feld**, **Messstelle**, **Artikel**.
+Fuer jede Ebene koennen Kopf- und Flaechenfarbe getrennt festgelegt werden.
+**Standardfarben** stellt die ruhige, aber unterscheidbare Akzentpalette wieder
+her; **Farben speichern** uebernimmt die Auswahl fuer das Projekt.
+
+Die Standardpalette wird vom dunklen Blau der Gesamtuebersicht ueber Blau,
+Petrol, Salbei und Sand bis zu einem hellen Violett fuer Artikel abgestuft.
+Die Farbwerte bleiben bewusst gedaempft, damit der Plan lebendig wirkt, ohne
+grell oder unruhig zu werden. Labels in Artikelzeilen werden links oder rechts
+in adaptiven Spalten angezeigt; bei mehreren Labels waechst die Zeile nach
+unten, ohne Menge und Artikelnummer zu verschieben.
+
 ## Export
 
 Aus dem Projekt können unter anderem Projektdatei, Übersicht, Excel, Word, PDF und GAEB erzeugt werden. Die Übersicht stellt die Messstellen und Feldverbindungen als lesbaren Plan dar und kann vor Feld-Detailseiten zusätzliche Verteilungsübersichten zeigen.

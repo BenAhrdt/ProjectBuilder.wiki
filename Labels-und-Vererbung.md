@@ -31,3 +31,11 @@ Regeln werden mit dem Projekt gespeichert und bei Duplikaten sowie Projektdatei-
 Export und -Import uebernommen. Uebersichtsplan und serverseitige Salesforce-
 Dokumente verwenden dieselben Regeln.
 
+## Darstellung im Uebersichtsplan
+
+Labels werden auch im Uebersichtsplan angezeigt. In Artikelzeilen werden linke
+und rechte Labels in getrennten, adaptiven Spalten platziert. Dadurch bleibt
+der Artikelname lesbar und Menge sowie Artikelnummer werden nicht nach unten
+verschoben. Wenn mehrere Labels nicht in eine Zeile passen, wird die
+Artikelzeile automatisch hoeher.
+
