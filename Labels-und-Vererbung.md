@@ -39,3 +39,7 @@ der Artikelname lesbar und Menge sowie Artikelnummer werden nicht nach unten
 verschoben. Wenn mehrere Labels nicht in eine Zeile passen, wird die
 Artikelzeile automatisch hoeher.
 
+Artikelzeilen haben standardmaessig keine eigene Hintergrundfarbe. Dadurch
+scheint die Farbe der uebergeordneten Karte durch. Eine eigene Artikelfarbe
+kann weiterhin ueber **Ebenenfarben** festgelegt werden.
+

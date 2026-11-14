@@ -92,7 +92,10 @@ Petrol, Salbei und Sand bis zu einem hellen Violett fuer Artikel abgestuft.
 Die Farbwerte bleiben bewusst gedaempft, damit der Plan lebendig wirkt, ohne
 grell oder unruhig zu werden. Labels in Artikelzeilen werden links oder rechts
 in adaptiven Spalten angezeigt; bei mehreren Labels waechst die Zeile nach
-unten, ohne Menge und Artikelnummer zu verschieben.
+unten, ohne Menge und Artikelnummer zu verschieben. Artikelzeilen sind
+standardmaessig transparent und uebernehmen dadurch die Flaechenfarbe der
+uebergeordneten Feld- oder Messstellenkarte. Eigene Artikelfarben koennen bei
+Bedarf weiterhin gesetzt werden.
 
 ## Export
 
