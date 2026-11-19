@@ -12,6 +12,19 @@ Die Artikelliste zeigt Artikelnummer, Beschreibung, Herstellerdaten, Preis und R
 
 Wenn Salesforce verbunden ist, kann das aktive Preisliste/Preisbuch eingelesen werden. Die Anwendung zeigt, ob ein Artikel im aktiven Salesforce-Preisbuch verfügbar ist.
 
+## Produktbilder
+
+Wenn die importierte Preisliste das Feld `MIME_Produktbild WEB_Dateiname`
+enthaelt, wird das zugeordnete Produktbild in der Artikelliste und in den
+Projektpositionen angezeigt. Fehlt die Bilddatei, bleibt das bisherige
+Artikel-Icon erhalten.
+
+Identische Bildinhalte werden im Release nur einmal ausgeliefert. Mehrere
+Artikel koennen dadurch auf dieselbe Bilddatei zeigen, ohne dass sich die
+Anzeige oder die Artikelzuordnung aendert. Broschueren, Prospekte und andere
+Dokumentartikel verwenden ein neutrales Artikel-Icon statt eines automatisch
+erkannten Geraetefamilienbilds.
+
 ## GridVis-Items und Vertriebskategorie
 
 Für Projektpositionen werden GridVis-Items automatisch aus Artikelmerkmalen abgeleitet. Der Wert kann am Artikel manuell korrigiert werden. Zusätzlich kann die Vertriebskategorie eines Artikels gepflegt werden, zum Beispiel **Gerät**, **Stromwandler/Sensor**, **Zubehör/Komponente** oder **Sonstiges**.

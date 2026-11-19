@@ -27,6 +27,14 @@ werden. Die Vorschau von Bildern, PDFs und weiteren unterstützten Dateitypen
 wird über **Öffnen** ausschließlich in einem neuen Browser-Tab geöffnet; der
 aktuelle ProjectBuilder-Tab bleibt dabei unverändert.
 
+## Artikelbilder
+
+Projektpositionen verwenden, sofern vorhanden, das dem Artikel zugeordnete
+Produktbild. Die Bilder stammen aus dem Preislistenfeld
+`MIME_Produktbild WEB_Dateiname` und werden zusammen mit der Anwendung
+aktualisiert. Gleiche Bildinhalte werden nur einmal gespeichert und von allen
+betroffenen Artikeln gemeinsam verwendet.
+
 ## Preise und Positionen
 
 Für Positionen stehen unter anderem zur Verfügung:
