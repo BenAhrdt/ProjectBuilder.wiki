@@ -16,6 +16,10 @@ Zu den auswählbaren Datenbereichen gehören auch **FAQ & Technik**. FAQ-Einträ
 und technische Gerätedaten werden gemeinsam mit dem aktiven Datenbankprofil
 gesichert und können daraus wiederhergestellt werden.
 
+Der FAQ-/Technikbestand enthält zusätzlich archivierte Einträge. Diese werden
+nicht gelöscht, sondern im Blatt **Archiv** der Arbeitsmappe mitgeführt. Auch
+beim Backup und bei der Wiederherstellung bleibt dieser Archivbestand erhalten.
+
 ## Darstellung und Sprache
 
 In den Einstellungen lassen sich der bevorzugte lokale Port, der Browsermodus und die Sprache konfigurieren. Änderungen am Startverhalten werden beim nächsten Start wirksam.

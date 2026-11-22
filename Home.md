@@ -19,7 +19,7 @@ ProjectBuilder unterstützt den kompletten Ablauf von der Kunden- und Artikeldat
 | Artikel | Preislistenimport, Salesforce-Preisbuch, Suche, Preise, Rabattgruppen, GridVis-Items, Vertriebskategorien |
 | Projekte | Anlegen, Duplizieren, Strukturbaum, Favoriten, Drag & Drop, Artikeltausch, Rabatte, Festpreise, GridVis-Items, Inbetriebnahmetypen, farbige Labels, Labelvorlagen und Ebenenfarben im Uebersichtsplan |
 | GridVis-Items | Projektsumme übernehmen sowie AZR für Lizenzerweiterung, abweichende Verlängerung und Reaktivierung berechnen |
-| FAQ & Technik | Lokale, durchsuchbare FAQ und technische Gerätedaten aus einer gemeinsamen Excel-Datei |
+| FAQ & Technik | Durchsuchbare FAQ und technische Gerätedaten mit automatischer Salesforce-Synchronisierung, Archiv und Konfliktvergleich |
 | Inbetriebnahme | Automatische Typ-1-bis-5-Zuordnung und zusätzliches Inbetriebnahme-Blatt im Excel-Export |
 | Exporte | Projektdatei, Übersicht, Excel, Word, PDF und GAEB |
 | Salesforce | Verbindung, Kundenimport, Artikelimport, Opportunity-/Angebotssynchronisation, optionaler Startcheck und Offlinebetrieb |
@@ -27,8 +27,10 @@ ProjectBuilder unterstützt den kompletten Ablauf von der Kunden- und Artikeldat
 | Datenbankprofile | Getrennte Datenbestände, Profilkopien, Wechsel und Löschen inaktiver Profile |
 | Anwendung | Globale Suche, Deutsch/Englisch/Spanisch, Changelog, Wiki-Link und Update-Status |
 
-Für **FAQ & Technik** wird die gemeinsame Excel-Datei über den normalen lokalen
-Dateiauswahldialog manuell importiert.
+Für **FAQ & Technik** wird die gemeinsame Excel-Datei beim Öffnen aus Salesforce
+geprüft und bei Bedarf automatisch importiert. Änderungen werden beim
+Speichern automatisch synchronisiert; ein manuelles Zurückspielen der Datei ist
+nicht erforderlich.
 
 ## Anleitungen
 

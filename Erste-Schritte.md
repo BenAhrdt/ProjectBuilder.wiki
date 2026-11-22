@@ -14,6 +14,8 @@ ProjectBuilder öffnet die Kundenübersicht als zentrale Arbeitsfläche. Die Anw
 - Nach einer erfolgreichen Salesforce-Anmeldung besteht eine geschützte lokale Sitzung. Diese erlaubt den Offlinebetrieb; nach **Abmelden** ist für den nächsten lokalen Zugriff wieder eine Anmeldung erforderlich.
 - Die Sprache kann zwischen Deutsch, Englisch und Spanisch gewechselt werden.
 - Im Footer befinden sich Changelog, Versionsinformation und der Link zum GitHub-Wiki.
+- Wenn ein Update verfügbar ist, zeigt der Update-Dialog die Release Notes mit
+  den wichtigsten neuen, geänderten und behobenen Funktionen an.
 
 ## Empfohlener Arbeitsablauf
 
