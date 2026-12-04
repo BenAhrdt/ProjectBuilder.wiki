@@ -6,6 +6,14 @@ Ein Projekt wird einem Kunden zugeordnet und erhält einen Namen, eine Beschreib
 
 ## Projektstruktur
 
+Der Artikelbereich im rechten Bereich wird seitenweise geladen, damit große
+Projektansichten schneller öffnen. Die Suche arbeitet trotzdem im vollständigen
+Artikelbestand. Projektpositionen und Favoriten werden unabhängig von der
+aktuellen Katalogseite geladen und bleiben deshalb sichtbar. Das runde blaue
+Info-Symbol öffnet per Klick die Artikeldetails. Das Detailfenster wird passend
+rechts oder links neben dem Symbol platziert, damit es auch an kleinen
+Bildschirmen nicht dauerhaft Inhalte überdeckt.
+
 Die Projektansicht ist als Arbeitsfläche aufgebaut:
 
 - links die hierarchische Projektstruktur,
@@ -106,6 +114,10 @@ uebergeordneten Feld- oder Messstellenkarte. Eigene Artikelfarben koennen bei
 Bedarf weiterhin gesetzt werden.
 
 ## Export
+
+Der GAEB-Export ist aktuell noch nicht verifiziert. Die Exportansicht weist
+deshalb ausdrücklich darauf hin, dass die erzeugte Datei vor der Verwendung
+auf Korrektheit geprüft werden muss.
 
 Aus dem Projekt können unter anderem Projektdatei, Übersicht, Excel, Word, PDF und GAEB erzeugt werden. Die Übersicht stellt die Messstellen und Feldverbindungen als lesbaren Plan dar und kann vor Feld-Detailseiten zusätzliche Verteilungsübersichten zeigen.
 

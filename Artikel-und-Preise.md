@@ -2,6 +2,13 @@
 
 ## Artikelliste
 
+Die Suche kann optional auf alle Artikeldaten erweitert werden. Die Einstellung
+**Alle Artikeldaten durchsuchen** wird pro Projekt gespeichert und eine Änderung
+aktualisiert die Treffer sofort. In der Artikelnummer-Spalte steht neben der
+Aktion **Entfernen** ein rundes blaues Info-Symbol. Ein Klick öffnet die
+Artikeldetails; dieselbe Funktion steht auch in der Projektstruktur und bei den
+Favoriten zur Verfügung.
+
 Die Artikelliste zeigt Artikelnummer, Beschreibung, Herstellerdaten, Preis und Rabattgruppe. Über die Suche lassen sich Artikel schnell finden. Auf breiten Ansichten wird eine Tabelle verwendet; auf kleineren Fenstern wechselt die Darstellung in lesbare Karten. Große Listen werden seitenweise geladen, damit Navigation und Bearbeitung flüssig bleiben.
 
 ## Preisliste importieren
