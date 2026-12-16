@@ -7,6 +7,24 @@ Beschreibung sowie optional einen Projektrabatt und eine
 Kundenvorgangsnummer. Die Nummer wird in der Projektübersicht und in den
 Projektdetails angezeigt; bestehende Projekte können dupliziert werden.
 
+## Salesforce-Kundenvorgang im Projekt
+
+Über **Kundenvorgang aus Salesforce wählen** kann ein Kundenvorgang bereits
+vor dem Erzeugen einer Opportunity mit dem Projekt verknüpft werden. Die Suche
+verwendet den Salesforce-Case und kann nach Kundenvorgangsnummer, Kunde, PLZ
+oder Ort filtern. Der verknüpfte Account wird bei Bedarf automatisch als
+lokaler Kunde importiert.
+
+Die Kundenvorgangsnummer kann auch direkt im Projekt geändert werden. Beim
+Verlassen des Feldes wird die Nummer exakt in Salesforce geprüft. Ist noch kein
+Kunde gesetzt, wird der Case-Account übernommen. Gehört der Case zu einem
+anderen als dem aktuell ausgewählten Kunden, fragt ProjectBuilder vor der
+Änderung nach. Wird der Kunde manuell gewechselt, werden die bisherige
+Kundenvorgangsnummer und die Case-Verknüpfung entfernt.
+
+Beim späteren Opportunity-Sync wird die Case-Verknüpfung automatisch in
+`Opportunity.Case__c` gespeichert.
+
 ## Projektstruktur
 
 Der Artikelbereich im rechten Bereich wird seitenweise geladen, damit große

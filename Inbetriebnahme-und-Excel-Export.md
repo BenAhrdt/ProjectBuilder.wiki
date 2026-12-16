@@ -42,6 +42,10 @@ Janitza-Logo. Die Tabelle verwendet das vorhandene Design und diese Spalten:
 `Messwert Stromzange in A`, `Absicherung`, `Modbus ID`, `IP-Adresse`,
 `Seriennummer`, `Mac`, `Bemerkung`
 
+Die Kundenvorgangsnummer steht in den Export-Kopfzeilen direkt unter der
+Kundennummer. Das gilt für die Projekt-, Inbetriebnahme-, Druck- und
+kaufmännischen Übersichten sowie für den Übersichtsplan.
+
 ## Automatisch übernommene Werte
 
 - **Einbauort**, **Feld** und **Name Ziel** werden aus der Projektstruktur

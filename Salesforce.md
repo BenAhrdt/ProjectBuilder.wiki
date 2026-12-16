@@ -26,6 +26,13 @@ Interessenten finden, bei denen noch keine Kundennummer gepflegt ist. Bei
 Opportunities wird die vorhandene Case-Verknüpfung Case__c für die
 Kundenvorgangsnummer des Projekts berücksichtigt.
 
+Im Projekt kann ein Case über **Kundenvorgang aus Salesforce wählen** direkt
+ausgewählt werden, auch wenn noch keine Opportunity existiert. Der zugehörige
+Account wird lokal importiert und mit dem Projekt verknüpft. Wird eine
+Kundenvorgangsnummer manuell geändert, prüft ProjectBuilder den exakten Case;
+bei einem abweichenden bereits ausgewählten Kunden ist eine Bestätigung nötig.
+Beim Opportunity-Sync wird die gespeicherte Case-ID in `Case__c` übernommen.
+
 ## Projekt-Synchronisation
 
 Ein Projekt kann als Opportunity und Angebot synchronisiert werden. Vor dem Senden können die Synchronisationsoptionen geprüft werden, zum Beispiel Umfang, Dokumente, Rabattdarstellung und Upload der Projektdatei.
