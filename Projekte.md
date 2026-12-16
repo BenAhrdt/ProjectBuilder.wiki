@@ -2,7 +2,10 @@
 
 ## Projekt anlegen
 
-Ein Projekt wird einem Kunden zugeordnet und erhält einen Namen, eine Beschreibung sowie optional einen Projektrabatt. Bestehende Projekte können dupliziert werden.
+Ein Projekt wird einem Kunden zugeordnet und erhält einen Namen, eine
+Beschreibung sowie optional einen Projektrabatt und eine
+Kundenvorgangsnummer. Die Nummer wird in der Projektübersicht und in den
+Projektdetails angezeigt; bestehende Projekte können dupliziert werden.
 
 ## Projektstruktur
 
@@ -126,6 +129,10 @@ Es verwendet das ProjectBuilder-Design mit Janitza-Kopf und übernimmt nur
 vorhandene Projektinformationen. UMG 800 erhält keine Wandlerschlüsse;
 `x/333mV` wird als **Low Power** erkannt. Fehlende Dokumentationswerte bleiben
 leer.
+
+Das Blatt **Druck effektive Preise** enthält die rabattierten effektiven Preise.
+Die frühere Bezeichnung **Druck ohne Rabatte** wird nicht mehr verwendet, da
+sie fälschlich Listenpreise vermuten ließ.
 
 ### Projektdatei importieren
 

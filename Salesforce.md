@@ -19,6 +19,13 @@ wenn keine lokale Sitzung mehr vorhanden ist, zum Beispiel nach dem Abmelden.
 
 Je nach Bereich können Kunden, verknüpfte Kundendaten und Artikel aus Salesforce übernommen oder aktualisiert werden. Die lokale Datenbank bleibt dabei die Arbeitsgrundlage der Anwendung.
 
+In der Salesforce-Kundensuche kann nach der **Kundenvorgangs-Nr.** gesucht
+werden. Die Suche verwendet das Standardobjekt Case und das Feld CaseNumber;
+der passende Account wird als Kunde angezeigt. Dadurch lassen sich auch
+Interessenten finden, bei denen noch keine Kundennummer gepflegt ist. Bei
+Opportunities wird die vorhandene Case-Verknüpfung Case__c für die
+Kundenvorgangsnummer des Projekts berücksichtigt.
+
 ## Projekt-Synchronisation
 
 Ein Projekt kann als Opportunity und Angebot synchronisiert werden. Vor dem Senden können die Synchronisationsoptionen geprüft werden, zum Beispiel Umfang, Dokumente, Rabattdarstellung und Upload der Projektdatei.

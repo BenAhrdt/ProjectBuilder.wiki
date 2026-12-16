@@ -10,6 +10,12 @@ Die Kundenübersicht bietet:
 - Neuanlage und Bearbeitung von Kunden,
 - Salesforce-Suche und Aktualisierung verknüpfter Kunden.
 
+In der Salesforce-Suche kann zusätzlich nach der **Kundenvorgangsnummer**
+gesucht werden. ProjectBuilder liest dafür den Salesforce-Kundenvorgang
+(Case) und übernimmt den verknüpften Account als Kundenkandidaten. Das ist
+besonders hilfreich, wenn für einen Interessenten noch keine Kundennummer
+vorhanden ist.
+
 Die rote Aktion **Kundenliste leeren** entfernt alle Kunden des aktiven
 Datenbankprofils nach einer Sicherheitsabfrage. Bestehende Projekte bleiben
 erhalten, werden aber ohne Kundenzuordnung gespeichert.

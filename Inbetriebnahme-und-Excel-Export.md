@@ -29,6 +29,10 @@ Beim Excel-Export wird neben den vorhandenen Projektblättern das Blatt
 **Inbetriebnahme** erzeugt. Es wird direkt mit ExcelJS aufgebaut; eine
 Excel-Vorlage gehört nicht zum Projekt und muss nicht mit verteilt werden.
 
+Das Blatt **Druck effektive Preise** enthält die rabattierten Preise. Der Name
+ersetzt die frühere Bezeichnung **Druck ohne Rabatte**, die missverständlich
+als Listenpreisliste verstanden werden konnte.
+
 Der Kopf enthält Ersteller, Datum, Projekt-/Kundeninformationen und das
 Janitza-Logo. Die Tabelle verwendet das vorhandene Design und diese Spalten:
 
